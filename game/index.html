@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" width="1280" height="800" aria-label="Lullock puzzle scene"></canvas>
+
+  <div id="hud">
+    <header class="title-block">
+      <h1>Lullock</h1>
+      <p class="tagline">the bedtime puzzle that dims you to sleep</p>
+    </header>
+
+    <p id="hint" class="hint">Turn each ring until its star rests in the moonbeam.</p>
+
+    <div id="breath" class="breath" hidden>
+      <p id="breath-label" class="breath-label">breathe in&hellip;</p>
+      <p id="breath-count" class="breath-count">breath one of three</p>
+    </div>
+
+    <p id="goodnight" class="goodnight" hidden>good night &mdash; the moon is asleep now</p>
+
+    <button id="begin" type="button">
+      <span class="begin-title">begin tonight&rsquo;s lullock</span>
+      <span class="begin-sub">click anywhere &middot; sound starts softly &middot; no score, no timer</span>
+    </button>
+
+    <p id="keys" class="keys">drag a ring &middot; arrow keys turn the chosen ring &middot; 1 2 3 choose a ring &middot; R begins again</p>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
