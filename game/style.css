@@ -1,0 +1,159 @@
+/* Lullock — quiet styling for a bedtime puzzle. System fonts only, no network. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #141a2e;
+}
+
+body {
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  color: #f3ead2;
+}
+
+#scene {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  cursor: grab;
+  touch-action: none;
+}
+
+#scene.dragging { cursor: grabbing; }
+
+#hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.title-block {
+  position: absolute;
+  top: 28px;
+  left: 36px;
+}
+
+.title-block h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: 44px;
+  letter-spacing: 0.14em;
+  color: #f6e7bd;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+}
+
+.tagline {
+  margin: 6px 0 0 2px;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  color: #cfc4a8;
+  opacity: 0.9;
+}
+
+.hint {
+  position: absolute;
+  left: 50%;
+  bottom: 64px;
+  transform: translateX(-50%);
+  margin: 0;
+  font-size: 17px;
+  letter-spacing: 0.04em;
+  color: #efe6cd;
+  text-align: center;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.6);
+  white-space: nowrap;
+}
+
+.breath {
+  position: absolute;
+  left: 50%;
+  bottom: 96px;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.breath-label {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 34px;
+  letter-spacing: 0.1em;
+  color: #f6e7bd;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.55);
+}
+
+.breath-count {
+  margin: 8px 0 0;
+  font-size: 13px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #c9bd9c;
+}
+
+.goodnight {
+  position: absolute;
+  left: 50%;
+  bottom: 110px;
+  transform: translateX(-50%);
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  font-style: italic;
+  letter-spacing: 0.06em;
+  color: #f6e7bd;
+  text-align: center;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.6);
+  white-space: nowrap;
+}
+
+#begin {
+  position: absolute;
+  left: 50%;
+  top: 58%;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+  background: rgba(20, 26, 46, 0.55);
+  border: 1px solid rgba(246, 231, 189, 0.55);
+  border-radius: 999px;
+  padding: 18px 34px;
+  color: #f6e7bd;
+  cursor: pointer;
+  font-family: inherit;
+  text-align: center;
+  backdrop-filter: blur(2px);
+}
+
+#begin:hover { background: rgba(38, 46, 74, 0.65); }
+
+.begin-title {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  letter-spacing: 0.08em;
+}
+
+.begin-sub {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: #cfc4a8;
+}
+
+.keys {
+  position: absolute;
+  right: 28px;
+  bottom: 18px;
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: #b9ad8d;
+  opacity: 0.85;
+}
